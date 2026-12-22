@@ -2,6 +2,8 @@
 
 Static public website for TALENTED SMART Infrastructure & Security Solutions.
 
+The visual identity in `assets/talented-smart-logo.svg` is a scalable vector adaptation of the logo artwork supplied by the company. `assets/favicon.svg` uses the matching shield emblem.
+
 ## Local preview
 
 ```sh
