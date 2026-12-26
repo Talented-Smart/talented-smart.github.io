@@ -238,6 +238,7 @@
           </div>
         </div>
         <form class="contact-form" id="lead-form">
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot">
           <label>
             <span>Name</span>
             <input type="text" name="name" required autocomplete="name">
@@ -248,7 +249,23 @@
           </label>
           <label>
             <span>Email or phone</span>
-            <input type="text" name="contact" required>
+            <input type="text" name="contact" required autocomplete="email">
+          </label>
+          <label>
+            <span>Country or market</span>
+            <select name="country" required>
+              <option value="">Select a market</option>
+              <option>Ghana</option>
+              <option>Nigeria</option>
+              <option>Côte d'Ivoire</option>
+              <option>Kenya</option>
+              <option>Uganda</option>
+              <option>Tanzania</option>
+              <option>South Africa</option>
+              <option>UAE</option>
+              <option>Other African market</option>
+              <option>Other international market</option>
+            </select>
           </label>
           <label>
             <span>I am interested in</span>
@@ -268,11 +285,27 @@
               <option>Investment or strategic partnership</option>
             </select>
           </label>
+          <label>
+            <span>Project timeline</span>
+            <select name="timeline" required>
+              <option value="">Select a timeline</option>
+              <option>Immediate — 30 days</option>
+              <option>1–3 months</option>
+              <option>3–6 months</option>
+              <option>6–12 months</option>
+              <option>Exploring / not decided</option>
+            </select>
+          </label>
+          <label class="full">
+            <span>Project location or delivery country</span>
+            <input type="text" name="location" required placeholder="City, region or country">
+          </label>
           <label class="full">
             <span>Project or requirement</span>
             <textarea name="message" rows="4" required></textarea>
           </label>
           <button class="button button-primary full" type="submit">Send enquiry <span>→</span></button>
+          <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
