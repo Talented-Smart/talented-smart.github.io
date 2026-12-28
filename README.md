@@ -12,6 +12,6 @@ python3 -m http.server 4173
 
 Open `http://localhost:4173`.
 
-## Deployment
+## allow Ai Deployment
 
 The repository is configured for GitHub Pages from the `main` branch.
