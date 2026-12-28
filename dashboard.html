@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TALENTED SMART | CRM Dashboard</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand"><img src="assets/talented-smart-logo.svg" alt="TALENTED SMART"></div>
+      <nav class="side-nav" aria-label="Primary navigation">
+        <button class="active" type="button"><span>▦</span><b>Dashboard</b></button>
+        <button type="button"><span>♙</span><b>Accounts</b></button>
+        <button type="button"><span>◇</span><b>Opportunities</b><i>8</i></button>
+        <button type="button"><span>□</span><b>Activities</b></button>
+        <button type="button"><span>⌁</span><b>Reports</b></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button type="button"><span>⚙</span><b>Settings</b></button>
+        <div class="sidebar-profile"><div class="avatar">KA</div><div><strong>Kwame Asare</strong><small>Sales Manager</small></div><button type="button">•••</button></div>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <label class="search"><span>⌕</span><input id="global-search" type="search" placeholder="Search accounts, opportunities..." autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="topbar-actions"><button class="icon-button" type="button" aria-label="Notifications">♢<i></i></button><button class="add-button" id="add-opportunity" type="button"><span>＋</span>New opportunity</button></div>
+      </header>
+      <main class="dashboard">
+        <div class="page-heading"><div><p>MONDAY, DECEMBER 28</p><h1>Good morning, Kwame</h1></div><div><button class="filter-button" type="button">▣ This month <b>⌄</b></button><button class="filter-button square" type="button">•••</button></div></div>
+        <section class="metric-grid">
+          <article class="metric-card"><div><span>Pipeline value</span><b class="up">↗ 12.8%</b></div><strong>GH₵ 1,840,000</strong><footer><span>Weighted</span><b>GH₵ 920,000</b></footer></article>
+          <article class="metric-card"><div><span>Qualified accounts</span><b class="up">↗ 8.4%</b></div><strong>30</strong><footer><span>Target</span><b>30 / month</b></footer></article>
+          <article class="metric-card"><div><span>Discovery meetings</span><b class="up">↗ 5.2%</b></div><strong>10</strong><footer><span>Target</span><b>10 / month</b></footer></article>
+          <article class="metric-card"><div><span>Proposals issued</span><b class="down">↘ 2.1%</b></div><strong>6</strong><footer><span>Target</span><b>4 / month</b></footer></article>
+        </section>
+        <section class="content-grid">
+          <article class="panel pipeline-panel">
+            <div class="panel-heading"><div><h2>Pipeline overview</h2><p>Opportunities by stage</p></div><button class="text-button" type="button">View report →</button></div>
+            <div class="stage-summary"><div><i class="dot blue"></i><strong>GH₵ 480K</strong><p>Qualified</p></div><div><i class="dot cyan"></i><strong>GH₵ 620K</strong><p>Discovery</p></div><div><i class="dot orange"></i><strong>GH₵ 440K</strong><p>Proposal</p></div><div><i class="dot navy"></i><strong>GH₵ 300K</strong><p>Commercial</p></div></div>
+            <div class="chart-wrap"><div class="axis"><span>800K</span><span>600K</span><span>400K</span><span>200K</span><span>0</span></div><div class="chart"><div class="grid"><i></i><i></i><i></i><i></i><i></i></div><div class="bars"><div><b style="--h:42%"></b><b class="past" style="--h:36%"></b><span>Qualified</span></div><div><b style="--h:68%"></b><b class="past" style="--h:52%"></b><span>Discovery</span></div><div><b style="--h:53%"></b><b class="past" style="--h:61%"></b><span>Proposal</span></div><div><b style="--h:76%"></b><b class="past" style="--h:57%"></b><span>Commercial</span></div><div><b style="--h:38%"></b><b class="past" style="--h:31%"></b><span>Won</span></div></div></div></div>
+            <div class="legend"><span><i class="current"></i>This month</span><span><i class="past-dot"></i>Last month</span></div>
+          </article>
+          <article class="panel actions-panel">
+            <div class="panel-heading"><div><h2>Today’s actions</h2><p>Monday, 28 December</p></div><button class="circle-button" type="button">＋</button></div>
+            <div class="action-list">
+              <button type="button"><time>09:00</time><i class="call">☎</i><span><strong>Discovery call</strong><small>Volta River Authority</small></span><em class="high">High</em></button>
+              <button type="button"><time>11:30</time><i class="mail">✉</i><span><strong>Send proposal</strong><small>Ecobank Ghana</small></span><em class="medium">Medium</em></button>
+              <button type="button"><time>14:00</time><i class="meeting">▦</i><span><strong>Partner meeting</strong><small>Axis Communications</small></span><em class="medium">Medium</em></button>
+              <button type="button"><time>16:30</time><i class="call">☎</i><span><strong>Follow up</strong><small>Ghana Ports &amp; Harbours</small></span><em class="low">Low</em></button>
+            </div>
+            <button class="view-all" type="button">View all activities →</button>
+          </article>
+        </section>
+        <section class="panel opportunities-panel">
+          <div class="panel-heading table-heading"><div><h2>Recent opportunities</h2><p>Latest activity across your pipeline</p></div><div class="table-actions"><label class="table-search"><span>⌕</span><input id="table-search" type="search" placeholder="Search" autocomplete="off"></label><button class="filter-button" type="button">All stages ⌄</button></div></div>
+          <div class="table-wrap"><table><thead><tr><th>Account</th><th>Opportunity</th><th>Stage</th><th>Value</th><th>Probability</th><th>Next action</th><th></th></tr></thead><tbody id="opportunities-body">
+            <tr data-search="volta river authority smart grid modernization"><td><div class="account"><span class="vra">VR</span><div><strong>Volta River Authority</strong><small>Government</small></div></div></td><td>Smart grid modernization</td><td><span class="stage discovery">Discovery</span></td><td><strong>GH₵ 420,000</strong></td><td><div class="probability"><span><i style="width:65%"></i></span><b>65%</b></div></td><td><div class="next"><strong>Today, 09:00</strong><small>Discovery call</small></div></td><td><button class="row-menu">•••</button></td></tr>
+            <tr data-search="ecobank ghana banking security upgrade"><td><div class="account"><span class="eco">E</span><div><strong>Ecobank Ghana</strong><small>Banking</small></div></div></td><td>Banking security upgrade</td><td><span class="stage proposal">Proposal</span></td><td><strong>GH₵ 280,000</strong></td><td><div class="probability"><span><i style="width:75%"></i></span><b>75%</b></div></td><td><div class="next"><strong>Today, 11:30</strong><small>Send proposal</small></div></td><td><button class="row-menu">•••</button></td></tr>
+            <tr data-search="ghana ports harbours perimeter security"><td><div class="account"><span class="gp">GP</span><div><strong>Ghana Ports &amp; Harbours</strong><small>Logistics</small></div></div></td><td>Perimeter security</td><td><span class="stage commercial">Commercial</span></td><td><strong>GH₵ 360,000</strong></td><td><div class="probability"><span><i style="width:80%"></i></span><b>80%</b></div></td><td><div class="next"><strong>Today, 16:30</strong><small>Commercial follow-up</small></div></td><td><button class="row-menu">•••</button></td></tr>
+            <tr data-search="axis communications regional distribution"><td><div class="account"><span class="axis">A</span><div><strong>Axis Communications</strong><small>Technology partner</small></div></div></td><td>Regional distribution</td><td><span class="stage qualified">Qualified</span></td><td><strong>GH₵ 195,000</strong></td><td><div class="probability"><span><i style="width:50%"></i></span><b>50%</b></div></td><td><div class="next"><strong>Tomorrow, 14:00</strong><small>Partner meeting</small></div></td><td><button class="row-menu">•••</button></td></tr>
+          </tbody></table></div>
+          <div class="table-footer"><span id="table-count">Showing 4 of 30 opportunities</span><button type="button">View all opportunities →</button></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><div class="modal" role="dialog" aria-modal="true"><div class="modal-heading"><div><p>NEW RECORD</p><h2>Create opportunity</h2></div><button id="close-modal" type="button">×</button></div><form id="opportunity-form"><label>Account name<input name="account" required placeholder="Enter account name"></label><label>Opportunity name<input name="opportunity" required placeholder="Enter opportunity name"></label><div class="form-row"><label>Stage<select name="stage"><option>Qualified</option><option>Discovery</option><option>Proposal</option><option>Commercial</option></select></label><label>Value (GH₵)<input name="value" type="number" min="0" placeholder="0"></label></div><div class="modal-actions"><button class="cancel-button" id="cancel-modal" type="button">Cancel</button><button class="add-button" type="submit">Create opportunity</button></div></form></div></div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
