@@ -1,4 +1,4 @@
-enable# TALENTED SMART Website
+# TALENTED SMART Website
 
 Static public website for TALENTED SMART Infrastructure & Security Solutions.
 
@@ -14,4 +14,4 @@ Open `http://localhost:4173`.
 
 ## allow Ai Deployment
 
-The repository is configured for GitHub Pages from the `main` branch.
+The repository is configured for GitHub Pages from the `main branch and allowed access to ai.
